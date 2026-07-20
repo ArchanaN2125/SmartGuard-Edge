@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "sensorId": "chassis",
+    "sensorName": "Chassis",
+    "severity": "Normal",
+    "title": "Emerging vibration irregularity",
+    "timestamp": "2026-07-20T15:21:54.638Z",
+    "acknowledged": false,
+    "status": "Open"
+  }
+]
